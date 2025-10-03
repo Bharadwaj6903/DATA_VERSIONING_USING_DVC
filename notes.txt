@@ -8,7 +8,7 @@ dvc init
 
 /*
 1) local: git status
-2)  staging area/cache :  git add  , commit
+2)  staging area :  git add  , commit
 3)remote repository : git push 
 */
 
@@ -32,3 +32,13 @@ dvc remote add -d myremote C:\Users\BHARAD~1\AppData\Local\Temp\mymlopsstorage
 
 Observe the config file in .dvc folder 
 
+ git add .
+ git commit -m "Initial commit with dvc config files"
+
+
+
+Create data_ingestion.py in src 
+
+python src/data_ingestion.py 
+
+dvc add data/customer.csv 
