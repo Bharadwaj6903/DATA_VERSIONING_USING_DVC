@@ -1,0 +1,34 @@
+DVC makes a data repository to store data.csv 
+
+create data , src folders
+
+git init 
+dvc init
+
+
+/*
+1) local: git status
+2)  staging area/cache :  git add  , commit
+3)remote repository : git push 
+*/
+
+/*  DVC
+1) local: dvc status
+2)  staging area/cache :  dvc add 
+3)DVC remote repository : dvc push 
+*/
+
+
+Make a github reporitory 
+git remote add origin https://github.com/Bharadwaj6903/DATA_VERSIONING_USING_DVC.git
+
+//add remote for dvc (here we will make local dvc reporitory)
+We will store in temp folder 
+go to cmd add write echo %TEMP% 
+
+output : C:\Users\BHARAD~1\AppData\Local\Temp
+
+dvc remote add -d myremote C:\Users\BHARAD~1\AppData\Local\Temp\mymlopsstorage
+
+Observe the config file in .dvc folder 
+
